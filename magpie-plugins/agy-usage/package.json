@@ -1,0 +1,37 @@
+{
+  "name": "magpie-agy-quota",
+  "version": "0.1.0",
+  "description": "Read-only manual Antigravity quota viewer for Magpie using local `agy usage --json`. No proxying, no background polling.",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": {
+    ".": "./index.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "lib.mjs",
+    "icon.svg",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shlllshlll/toolbelt.git",
+    "directory": "magpie-plugins/agy-usage"
+  },
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/"
+  },
+  "keywords": [
+    "magpie",
+    "magpie-plugin",
+    "opencode-plugin",
+    "antigravity",
+    "agy",
+    "quota",
+    "usage"
+  ],
+  "license": "MIT"
+}

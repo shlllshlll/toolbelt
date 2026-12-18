@@ -8,6 +8,8 @@ Handy scripts — Tampermonkey userscripts, shell tools, media automation.
 
 ```text
 .
+├── magpie-plugins/             # Magpie 插件
+│   └── agy-usage/              # Antigravity 只读手动额度查看插件（无反代、无定时轮询）
 ├── userscripts/                # 油猴脚本（Tampermonkey / ScriptCat）
 │   ├── fnos-danmaku.user.js    # 飞牛影视弹幕增强
 │   ├── README.md               # 安装、配置、适配与排查
@@ -15,6 +17,12 @@ Handy scripts — Tampermonkey userscripts, shell tools, media automation.
 └── scripts/
     └── media.sh                # 通用媒体转换（图片 / GIF / 视频 / 音频 / 信息查看）
 ```
+
+## magpie-plugins
+
+### Antigravity Usage（`magpie-agy-quota`）
+
+[`magpie-plugins/agy-usage`](magpie-plugins/agy-usage/README.md)（npm 包名 `magpie-agy-quota`）是一个面向 [Magpie](https://usemagpie.ai) 的只读额度查看插件：不提供任何反代/模型路由能力，也不响应 Magpie 的后台定时轮询，仅在额度卡片上手动点击「刷新用量」按钮时执行本地 `agy usage --json` 并更新显示。安装：`magpie plugin add magpie-agy-quota`，详见 [magpie-plugins/agy-usage/README.md](magpie-plugins/agy-usage/README.md)。
 
 ## userscripts
 
