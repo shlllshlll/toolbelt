@@ -143,6 +143,7 @@ test("readCache and writeCache round-trip cleanly", () => {
 test("buildUsageResult returns placeholder when no snapshot exists", () => {
   const empty = buildUsageResult(null)
   assert.equal(empty.windows.length, 1)
+  assert.equal(empty.windows[0].used, 0)
   assert.equal(empty.windows[0].aside, true)
   assert.equal(empty.actions.length, 1)
   assert.equal(empty.actions[0].id, REFRESH_ACTION_ID)

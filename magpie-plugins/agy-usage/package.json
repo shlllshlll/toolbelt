@@ -1,6 +1,6 @@
 {
   "name": "magpie-agy-quota",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Read-only manual Antigravity quota viewer for Magpie using local `agy usage --json`. No proxying, no background polling.",
   "type": "module",
   "main": "./index.mjs",

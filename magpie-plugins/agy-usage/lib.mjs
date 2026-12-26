@@ -280,6 +280,10 @@ export function buildUsageResult(snapshot) {
       windows: [
         {
           name: "Status",
+          // Must provide a numeric `used` so Magpie does not mark the window as
+          // text-only (`text: true`), which triggers an early `norings` return
+          // in the menu bar panel and hides `actions` ("Refresh usage" button).
+          used: 0,
           aside: true,
           display: "未查询 · 请点击下方「刷新用量」按钮（右上角刷新不触发查询）",
         },
